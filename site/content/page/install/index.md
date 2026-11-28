@@ -42,8 +42,8 @@ Standardmäßig gibt es in VoteEasy **zwei** Organisationen, die mit Beispieldat
 Jede der Organisationen hat **drei** Nutzer:
 
 * Teilnehmer 1: `emil` mit Passwort: `emil`
-* Teilnehmer 2: `sandman` mit Passwort: `sandman`
-* Administrator: `gongbing` mit Passwort: `gongbing`
+* Administrator 1: `sandmann` mit Passwort: `sandmann`
+* Administrator 2: `gongbing` mit Passwort: `gongbing`
 
 Nach erfolgtem Login sollten die Passwörter aus Sicherheitsgründen geändert werden.
 
