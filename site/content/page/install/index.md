@@ -39,9 +39,10 @@ Standardmäßig gibt es in VoteEasy **zwei** Organisationen, die mit Beispieldat
 * `Partei`
 * `Gartenverein`
 
-Jede der Organisationen hat **drei** Nutzer:
+Jede der Organisationen hat **vier** Nutzer:
 
 * Teilnehmer 1: `emil` mit Passwort: `emil`
+* Teilnehmer 2: `traudel` mit Passwort: `traudel`
 * Administrator 1: `sandmann` mit Passwort: `sandmann`
 * Administrator 2: `gongbing` mit Passwort: `gongbing`
 
