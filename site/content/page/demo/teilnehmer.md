@@ -22,6 +22,8 @@ Bitte dieses Passwort selbst wählen und doppelt eingeben, da es nicht vom Admin
 
 # Login
 
+Da jede Anmeldung genau einer Organisation zugeordnet ist, benötigt man für jede Organisation einen eigenen Nutzernamen und ein eigenes Passwort, kann also nicht mit genau einem persönlichen Konto an Abstimmungen verschiedener Organisationen teilnehmen.
+
 Die Anmeldung erfolgt über die Eingabemaske, bei der man seine Organisation, seinen Nutzernamen/Organisationstoken sowie sein Passwort eingeben muss.
 
 ![Login](/img/demo/registerlogin/login.png)

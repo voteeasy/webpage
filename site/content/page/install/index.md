@@ -6,6 +6,21 @@ comments: false
 
 ## Technologiestack
 
+### Als Nutzer von VoteEasy
+
+Es wird empfohlen einen aktuellen Browser zu verwenden, um VoteEasy zu nutzen. Die Anwendung ist für die Nutzung auf Desktop-PCs optimiert, funktioniert aber je nach Bildschirmgröße auch auf Tablets und Smartphones.
+
+Mögliche Browser sind:
+* [Mozilla Firefox](https://www.mozilla.org/firefox/)
+* [Vivaldi](https://vivaldi.com/)
+* [Google Chrome](https://www.google.com/chrome/)
+
+Der Instanzadmin wird Dir dann die genaue Adresse mitteilen, unter der Du VoteEasy aufrufen kannst. Die Adresse kann z.B. so aussehen: `https://voteeasy.meine-domain.de`.
+
+Bei Installation auf dem eigenen Rechner erreichst Du die Startseite über [http://localhost:8080](http://localhost:8080) .
+
+### Wenn Du VoteEasy selbst betreibst
+
 Als Administrator sollte man sich mit den folgenden Technologien auskennen, um VoteEasy installieren und betreiben zu können:
 
 * Programmiersprache: [Java](https://java.sun.com) 17
@@ -15,9 +30,7 @@ Als Administrator sollte man sich mit den folgenden Technologien auskennen, um V
 * Build-Tool: [Maven](https://maven.apache.org/)
 * Containerisierung: [Docker](https://www.docker.com/)
 
-## Lizenzbedingungen
-
-Die Anwendung selbst ist unter der Lizenz [AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.de.html) verfügbar und kann lokal installiert werden. Änderungen am Quellcode sind möglich und können in der eigenen Installation vorgenommen werden. Weiterentwicklung und umfangreichere Anpassungen sind möglich, solange die Lizenzbedingungen eingehalten werden.
+Der Betrieb von VoteEasy verursacht Aufwände, obwohl die Anwendung selbst kostenfrei zur Verfügung steht. Aspekte wie HTTPS, Backups, Updates und Datenbankabsicherung müssen beachtet werden, um Teilnehmerdaten zu schützen und die Anwendung stabil betreiben zu können.
 
 ## Installationshinweise
 
@@ -48,9 +61,11 @@ Jede der Organisationen hat **vier** Nutzer:
 
 ### {{<icon class="fa fa-key" style="font-size:32px;color:#ed9b57">}} Was sollte man umgehend tun?
 
-Aus Sicherheitsgründen sollten alle Passwörter verändert werden!
+Aus Sicherheitsgründen sollten **alle** Passwörter verändert werden!
 
-Das gilt insbesondere für das Instanzadministratorkonto in der Organisation Voteeasy.
+Da es keine Passwortwiederherstellung gibt, ist es wichtig, dass man sich die Passwörter gut aufbewahrt. Denkbar ist hierbei ein kostenfreier Password-Manager wie [KeePassXC](https://keepassxc.org), der die Passwörter verschlüsselt speichert. Jeder angemeldete Nutzer kann sein Passwort in den Einstellungen selbst verändern.
+
+Das gilt insbesondere für das Instanzadministratorkonto in der Organisation VoteEasy.
 
 Die initialen Standardzugangsdaten sind:
 
@@ -62,12 +77,16 @@ Nur der Superadmin/Instanzadmin kann obige Beispielorganisationen entfernen, um 
 
 Es ist jederzeit möglich, weitere Organisationen anzulegen!
 
-## Individuelle Unterstützung und Anfragen
+## Lizenzbedingungen
+
+Die Anwendung selbst ist unter der Lizenz [AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.de.html) verfügbar und kann lokal installiert werden. Änderungen am Quellcode sind möglich und können in der eigenen Installation vorgenommen werden. Weiterentwicklung und umfangreichere Anpassungen sind möglich, solange die Lizenzbedingungen eingehalten werden.
+
+## Individuelle Unterstützung, Support und Anfragen
 
 VoteEasy ist ein einfaches Abstimmungstool, das als freie Software zur Verfügung steht.
 
 Bei technischen oder inhaltlichen Anfragen besteht die Möglichkeit, sich [individuell zu melden](&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#118;&#111;&#116;&#101;&#101;&#97;&#115;&#121;&#64;&#97;&#105;&#107;&#105;&#45;&#105;&#116;&#46;&#100;&#101;&#63;&#115;&#117;&#98;&#106;&#101;&#99;&#116;&#61;&#65;&#110;&#102;&#114;&#97;&#103;&#101;&nbsp;&#122;&#117;&nbsp;&#86;&#111;&#116;&#101;&#69;&#97;&#115;&#121;).
 Ein kostenpflichtiger Support ist vereinbar und grundsätzlich möglich.
 
-Wir finden einen Weg.
+Wir finden einen Weg und freuen uns über Feedback.
 

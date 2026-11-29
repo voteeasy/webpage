@@ -49,6 +49,12 @@ Im Beispiel wäre hier **00961102-87** der einzugebende Benutzername, um sich ko
 Nachdem der Zugangscode einmal verwendet wurde, kann er nicht mehr zur Registrierung verwendet werden.
 Stattdessen kann man sich mit dem Code als Nutzername regulär anmelden.
 
+# Passwörter gut aufbewahren
+
+Die Anwendung unterstützt keine Passwortwiederherstellung, da keine Email-Adressen von Teilnehmern gesammelt werden.
+
+Wenn man sein Passwort vergisst, kann man sich nur durch den Organisationsadmin einen neuen Zugangscode zusenden lassen, um sich erneut zu registrieren. Ein Zugriff auf bisher abgegebene Stimmen ist dann nicht mehr möglich, da diese an den alten Zugangscode gebunden sind.
+
 # Anmeldung
 
 ## als Teilnehmer

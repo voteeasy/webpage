@@ -12,7 +12,7 @@ Grundsätzlich kann eine Abstimmung wie folgt in VoteEasy durchgeführt werden:
 
 * Administrator legt die Abstimmung an und legt deren Eigenschaften fest.
 * Administrator startet die Abstimmungsperiode; die Abstimmung ist für Teilnehmer eröffnet.
-* Die Teilnehmer können Ihre Abstimmung vornehmen und **einmalig** jeweils **eine** Stimme abgeben.
+* Die Teilnehmer können Ihre Abstimmung vornehmen und **einmalig** jeweils **eine** Stimme abgeben. Es gelten die gleichen Regeln wie bei einer Papierwahl. Jede in die Urne eingeworfene Stimme ist unveränderbar.
 * Jeder Teilnehmer kann für sich anzeigen lassen, welche Abstimmungsoption/Wahl er getroffen hat.
 * Während der laufenden Abstimmung kann nur der Administrator den Zwischenstand der Abstimmung einsehen.
 * Sobald die Abstimmung vom Administrator gestoppt wird, ist keine Stimmabgabe mehr möglich.
@@ -43,6 +43,10 @@ Außerhalb von Versammlungen kann jeder Teilnehmer eine Übersicht seiner eigene
 ![Abstimmungsübersicht](/img/demo/abstimmungen/laufende-stimmabgabe.png)
 
 Dies dient zur eigenen Kontrolle und Übersicht.
+
+## Archivierung von Ergebnissen
+
+Man kann zur Ablage oder rechtssicheren Dokumentation die Übersicht als PDF-Datei drucken oder nach dem Ende der Versammlung jederzeit einsehen.
 
 ## Anlegen
 

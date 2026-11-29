@@ -18,7 +18,7 @@ pygmentsCodefencesGuessSyntax = true
 # Avoid loading stuff remotely
 selfHosted = true
 homeTitle = "VoteEasy" # Set a different text for the header on the home page
-subtitle = "Ein einfaches Abstimmungstool für Dich"
+subtitle = "Einfaches Abstimmen für Dich"
 mainSections = ["post", "posts"]
 logo = "img/avatar-icon.png" # Expecting square dimensions
 favicon = "img/favicon.ico"

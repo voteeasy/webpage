@@ -8,6 +8,9 @@ alt="VoteEasy in a video"
 poster="/video/voteeasy-poster.png">}}
 
 ## Prinzipien von VoteEasy
+
+VoteEasy ist das Abstimmungstool hinter einfach-abstimmen.de.
+
 ### <i class="fa fa-user-shield" style='font-size:32px;color:#ed9b57'></i> Datenschutz
 
 Du installierst und betreibst deine eigene VoteEasy-Instanz und kannst Abstimmungen einfach und bequem im Browser vornehmen.
@@ -18,7 +21,8 @@ Du installierst und betreibst deine eigene VoteEasy-Instanz und kannst Abstimmun
 
 ### <i class="fa fa-user-secret" style='font-size:32px;color:#ed9b57'></i> Abstimmungen
 
-Mit VoteEasy sind offene und geheime Abstimmungen möglich.
+Mit VoteEasy sind offene und geheime Abstimmungen mit bis zu 10 Optionen möglich.
+Die Anwendung wurde bisher mit 3 bis 100 Teilnehmern erfolgreich verwendet, die per Webbrowser teilgenommen haben.
 Diese finden in jeweils eigenen Organisationen (Tenants) statt, die vom Versammlungsleiter als Organisationsadministrator verwaltet werden.
 Der Versammlungsleiter erhält keine Abstimmungsdaten von geheimen Abstimmungen.
 
@@ -35,3 +39,6 @@ Für Supportanfragen stehen wir zur Verfügung und bieten [individuelle](&#109;&
 ### <i class="fa fa-circle-check" style='font-size:32px;color:#ed9b57'></i> Rechtlich geprüft
 
 Die Programmentwicklung wurde von einem [Rechtsanwalt für Vereinsrecht](https://kanzlei-kohlmeier.de) ständig begleitet. Für ein rechtssicheres Abstimmungstool.
+
+Hast Du Fragen zu rechtlichen Aspekten der Nutzung von VoteEasy, wende Dich gern an die Kanzlei.
+Dies kann sowohl die rechtliche Prüfung von Abstimmungen, die Du mit VoteEasy durchführen möchtest, als auch die rechtliche Begleitung bei der Nutzung von VoteEasy betreffen.
