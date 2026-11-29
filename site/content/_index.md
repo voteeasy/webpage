@@ -11,8 +11,10 @@ poster="/video/voteeasy-poster.png">}}
 ### <i class="fa fa-user-shield" style='font-size:32px;color:#ed9b57'></i> Datenschutz
 
 Du installierst und betreibst deine eigene VoteEasy-Instanz und kannst Abstimmungen einfach und bequem im Browser vornehmen.
-* Es werden keine persönlichen Email-Adressen oder Daten der Teilnehmer gesammelt.
+* Es werden keine Email-Adressen von Teilnehmern gesammelt.
 * Es erfolgt keine Übertragung von Daten an Dritte.
+* Teilnehmer sehen Daten nur in ihrer eigenen Organisation (Tenant) und können keine Daten anderer Organisationen einsehen.
+* Du als Betreiber hast die volle Kontrolle über die Daten und kannst diese jederzeit auf Datenbankebene einsehen.
 
 ### <i class="fa fa-user-secret" style='font-size:32px;color:#ed9b57'></i> Abstimmungen
 

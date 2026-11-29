@@ -1,5 +1,5 @@
 baseurl = "https://voteeasy.aiki-it.de"
-DefaultContentLanguage = "en" # change to e.g. "de" to see translations
+DefaultContentLanguage = "de" # change to e.g. "de" to see translations
 title = "VoteEasy"
 pygmentsStyle = "trac"
 pygmentsUseClasses = true
@@ -18,7 +18,7 @@ pygmentsCodefencesGuessSyntax = true
 # Avoid loading stuff remotely
 selfHosted = true
 homeTitle = "VoteEasy" # Set a different text for the header on the home page
-subtitle = "Dein einfaches Abstimmungswerkzeug"
+subtitle = "Ein einfaches Abstimmungstool für Dich"
 mainSections = ["post", "posts"]
 logo = "img/avatar-icon.png" # Expecting square dimensions
 favicon = "img/favicon.ico"
