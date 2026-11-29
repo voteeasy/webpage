@@ -37,7 +37,7 @@ Die Anwendung ist dann in der Standardkonfiguration unter [http://localhost:8080
 
 Standardmäßig gibt es in VoteEasy **zwei** Organisationen, die mit Beispieldaten gefüllt sind:
 * `Partei`
-* `Gartenverein`
+* `Gartenverein` (ist deaktivert, um zu demonstrieren, dass Organisationen deaktiviert werden können)
 
 Jede der Organisationen hat **vier** Nutzer:
 
