@@ -1,6 +1,6 @@
 ---
 title: Installation
-subtitle: Wie bringe ich VoteEasy für mich zum Laufen?
+subtitle: Wie bringe ich VoteEasy bei mir zum Laufen?
 comments: false
 ---
 
