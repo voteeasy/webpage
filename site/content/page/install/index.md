@@ -37,7 +37,7 @@ Die Anwendung ist dann in der Standardkonfiguration unter [http://localhost:8080
 
 Standardmäßig gibt es in VoteEasy **zwei** Organisationen, die mit Beispieldaten gefüllt sind:
 * `Partei`
-* `Gartenverein` (ist deaktivert, um zu demonstrieren, dass Organisationen deaktiviert werden können)
+* `Gartenverein` (ist deaktiviert, um zu zeigen, dass Organisationen deaktiviert werden können)
 
 Jede der Organisationen hat **vier** Nutzer:
 
@@ -46,17 +46,19 @@ Jede der Organisationen hat **vier** Nutzer:
 * Administrator 1: `sandmann` mit Passwort: `sandmann`
 * Administrator 2: `gongbing` mit Passwort: `gongbing`
 
-Nach erfolgtem Login sollten die Passwörter aus Sicherheitsgründen geändert werden.
+### {{<icon class="fa fa-key" style="font-size:32px;color:#ed9b57">}} Was sollte man umgehend tun?
 
-### {{<icon class="fa fa-key" style="font-size:32px;color:#ed9b57">}} Was sollte man ändern?
+Aus Sicherheitsgründen sollten alle Passwörter verändert werden!
 
-Aus Sicherheitsgründen sollte mit Hilfe des Instanzadministratorkontos unverzüglich das Passwort verändert werden. Die initialen Zugangsdaten lauten:
+Das gilt insbesondere für das Instanzadministratorkonto in der Organisation Voteeasy.
+
+Die initialen Standardzugangsdaten sind:
 
 * VoteEasy-Organisation: `voteeasy`
 * VoteEasy-Superadmin: `gongbing`
 * VoteEasy-Superadmin-Passwort: `gongbing`
 
-Nur der Superadmin kann auch obige Beispielorganisationen entfernen, um die Anwendung für die eigene Umgebung anzupassen.
+Nur der Superadmin/Instanzadmin kann obige Beispielorganisationen entfernen, um die Anwendung für die eigene Umgebung anzupassen.
 
 Es ist jederzeit möglich, weitere Organisationen anzulegen!
 
