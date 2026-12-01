@@ -94,7 +94,7 @@ Wir finden einen Weg und freuen uns über Feedback.
 
 ## VoteEasy Ende-2-Ende-Testsuite
 
-Hat man die Anwendung bei sich selbst installiert, kann man zur Funktionsprüfung die VoteEasy-Ende-2-Ende-Testsuite](https://github.com/voteeasy/webapp-e2e-tests) laufen lassen. Dabei werden Anwendungsfälle durchgeprüft und die Ergebnisse auf Video aufgezeichnet und lokal auf Deinem Rechner abgelegt. Auf diese Art und Weise erhälst Du Einblicke in die Funktionsweise der Anwendung und kannst prüfen, ob die Installation korrekt funktioniert.
+Hat man die Anwendung bei sich selbst installiert, kann man zur Funktionsprüfung die [VoteEasy-Ende-2-Ende-Testsuite](https://github.com/voteeasy/webapp-e2e-tests) laufen lassen. Dabei werden Anwendungsfälle durchgeprüft und die Ergebnisse auf Video aufgezeichnet und lokal auf Deinem Rechner abgelegt. Auf diese Art und Weise erhälst Du Einblicke in die Funktionsweise der Anwendung und kannst prüfen, ob die Installation korrekt funktioniert.
 
 Derzeit laufen die Tests ca. 2-4 Minuten und geben am Ende beispielsweise folgende Ausgabe:
 
