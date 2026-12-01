@@ -96,14 +96,14 @@ Wir finden einen Weg und freuen uns über Feedback.
 
 Hat man die Anwendung bei sich selbst installiert, kann man zur Funktionsprüfung die [VoteEasy-Ende-2-Ende-Testsuite](https://github.com/voteeasy/webapp-e2e-tests) laufen lassen. Dabei werden Anwendungsfälle durchgeprüft und die Ergebnisse auf Video aufgezeichnet und lokal auf Deinem Rechner abgelegt. Auf diese Art und Weise erhälst Du Einblicke in die Funktionsweise der Anwendung und kannst prüfen, ob die Installation korrekt funktioniert.
 
-Derzeit laufen die Tests ca. 2-4 Minuten und geben am Ende beispielsweise folgende Ausgabe:
+Derzeit laufen die Tests ca. 5 Minuten und geben am Ende beispielsweise folgende Ausgabe:
 
-```text
+```terminaloutput
        Spec                                              Tests  Passing  Failing  Pending  Skipped
   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-  │ ✔  00login_logout_spec.ts                   00:05        7        7        -        -        - │
+  │ ✔  00login_logout_spec.ts                   00:04        7        7        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  01admin_gathering_spec.ts                00:05        1        1        -        -        - │
+  │ ✔  01admin_gathering_spec.ts                00:06        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
   │ ✔  02meeting_participation_spec.ts          00:02        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
@@ -111,16 +111,16 @@ Derzeit laufen die Tests ca. 2-4 Minuten und geben am Ende beispielsweise folgen
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
   │ ✔  04tsettings_workflow_spec.ts             00:14        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  05tsettings_invitation_workflow_spe      00:06        1        1        -        -        - │
+  │ ✔  05tsettings_invitation_workflow_spe      00:05        1        1        -        -        - │
   │    c.ts                                                                                        │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
   │ ✔  06urlParametersLogin_spec.ts             00:01        2        2        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
   │ ✔  07selfservice_spec.ts                    00:06        7        7        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  08urlParametersRegister_spec.ts          581ms        1        1        -        -        - │
+  │ ✔  08urlParametersRegister_spec.ts          574ms        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  09tenant_isolation_spec.ts               00:08        1        1        -        -        - │
+  │ ✔  09tenant_isolation_spec.ts               00:09        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
   │ ✔  10voting_rules_spec.ts                   00:10        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
@@ -130,7 +130,19 @@ Derzeit laufen die Tests ca. 2-4 Minuten und geben am Ende beispielsweise folgen
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
   │ ✔  13setting_validation_spec.ts             00:09        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  14multiuser_voting_spec.ts               00:23        3        3        -        -        - │
+  │ ✔  14multiuser_voting_spec.ts               00:22        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  15voting_lifecycle_spec.ts               00:16        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  16account_validation_spec.ts             00:37        6        6        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  17organisation_lifecycle_spec.ts         00:29        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  18authorisation_matrix_spec.ts           00:45        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  19organisation_name_spec.ts              00:06        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  20participation_privacy_spec.ts          00:15        2        2        -        -        - │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
-    ✔  All specs passed!                        02:08       32       32        -        -        -
+    ✔  All specs passed!                        04:40       53       53        -        -        -
 ```
