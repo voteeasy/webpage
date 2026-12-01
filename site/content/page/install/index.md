@@ -32,6 +32,8 @@ Als Administrator sollte man sich mit den folgenden Technologien auskennen, um V
 
 Der Betrieb von VoteEasy verursacht Aufwände, obwohl die Anwendung selbst kostenfrei zur Verfügung steht. Aspekte wie HTTPS, Backups, Updates und Datenbankabsicherung müssen beachtet werden, um Teilnehmerdaten zu schützen und die Anwendung stabil betreiben zu können.
 
+In Vorjahren haben wir die Anwendung öffentlich mit [Heroku](https://www.heroku.com/) (Datenbank und Web-Knoten) betrieben, aber jedes andere Hosting von Java-Anwendungen und SQL-Datenbanken ist möglich.
+
 ## Installationshinweise
 
 ### {{<icon class="fa fa-magnifying-glass-plus" style="font-size:32px;color:#ed9b57">}} Ausprobieren in 3 Schritten
