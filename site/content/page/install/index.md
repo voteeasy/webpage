@@ -92,3 +92,45 @@ Ein kostenpflichtiger Support ist vereinbar und grundsätzlich möglich.
 
 Wir finden einen Weg und freuen uns über Feedback.
 
+## VoteEasy Ende-2-Ende-Testsuite
+
+Hat man die Anwendung bei sich selbst installiert, kann man zur Funktionsprüfung die VoteEasy-Ende-2-Ende-Testsuite](https://github.com/voteeasy/webapp-e2e-tests) laufen lassen. Dabei werden Anwendungsfälle durchgeprüft und die Ergebnisse auf Video aufgezeichnet und lokal auf Deinem Rechner abgelegt. Auf diese Art und Weise erhälst Du Einblicke in die Funktionsweise der Anwendung und kannst prüfen, ob die Installation korrekt funktioniert.
+
+Derzeit laufen die Tests ca. 2-4 Minuten und geben am Ende beispielsweise folgende Ausgabe:
+
+```text
+       Spec                                              Tests  Passing  Failing  Pending  Skipped
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  00login_logout_spec.ts                   00:05        7        7        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  01admin_gathering_spec.ts                00:05        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  02meeting_participation_spec.ts          00:02        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  03tenant_admin_spec.ts                   00:12        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  04tsettings_workflow_spec.ts             00:14        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  05tsettings_invitation_workflow_spe      00:06        1        1        -        -        - │
+  │    c.ts                                                                                        │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  06urlParametersLogin_spec.ts             00:01        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  07selfservice_spec.ts                    00:06        7        7        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  08urlParametersRegister_spec.ts          581ms        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  09tenant_isolation_spec.ts               00:08        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  10voting_rules_spec.ts                   00:10        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  11invitation_lifecycle_spec.ts           00:19        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  12selfservice_credentials_spec.ts        00:03        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  13setting_validation_spec.ts             00:09        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  14multiuser_voting_spec.ts               00:23        3        3        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        02:08       32       32        -        -        -
+```
