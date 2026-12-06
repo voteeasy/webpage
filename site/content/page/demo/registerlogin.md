@@ -4,6 +4,8 @@ subtitle: Wie startet man mit VoteEasy?
 comments: false
 ---
 
+Entweder man hat als Nutzer einen Zugangscode von einem Administrator erhalten, um sich zu registrieren und anzumelden, oder man registriert sich selbst als Administrator einer neuen Organisation und kann dann selbst Teilnehmer einladen.
+
 # Selbstregistrierung
 
 Um mit VoteEasy zu starten, muss man zuerst für sich eine eigene Organisation, auch Tenant genannt, registrieren.
