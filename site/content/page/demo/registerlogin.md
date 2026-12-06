@@ -7,7 +7,7 @@ comments: false
 # Selbstregistrierung
 
 Um mit VoteEasy zu starten, muss man zuerst für sich eine eigene Organisation, auch Tenant genannt, registrieren.
-Dies kann man selbst tun:
+Dies kann man selbst tun, indem nan die URL `http://localhost:8080/registerselfservice` aufruft:
 
 ![Registrierung - Name](/img/demo/registerlogin/selbstregistrierung-start.png)
 
