@@ -26,9 +26,15 @@ Als Administrator sollte man sich mit den folgenden Technologien auskennen, um V
 * Programmiersprache: [Java](https://java.sun.com) 17
 * Framework: [SpringBoot](https://spring.io/projects/spring-boot) Version 3
 * Datenbank: [PostgreSQL](https://www.postgresql.org/) (andere sind aber möglich und konfigurierbar)
-* Frontend: HTML5, CSS3, JavaScript, Bootstrap 5.3.2
 * Build-Tool: [Maven](https://maven.apache.org/)
 * Containerisierung: [Docker](https://www.docker.com/)
+* Frontend: HTML5, CSS3, JavaScript libraries:
+     * [Google Charts](https://developers.google.com/chart) - loaded directly from Google CDN
+     * [Bootstrap 4.6.0](https://getbootstrap.com/docs/4.6/getting-started/introduction/)
+     * [Font Awesome Free 7.3.1](https://fontawesome.com/v7.3.1)
+     * [Flag-Icons 7.6.0](https://www.npmjs.com/package/flag-icons)
+     * [jQuery 3.5.1](https://jquery.com/)
+     * [Show Password Toggle](https://github.com/coliff/bootstrap-show-password-toggle)
 
 Der Betrieb von VoteEasy verursacht Aufwände, obwohl die Anwendung selbst kostenfrei zur Verfügung steht. Aspekte wie HTTPS, Backups, Updates und Datenbankabsicherung müssen beachtet werden, um Teilnehmerdaten zu schützen und die Anwendung stabil betreiben zu können.
 
