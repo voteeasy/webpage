@@ -25,7 +25,7 @@ Als Administrator sollte man sich mit den folgenden Technologien auskennen, um V
 
 * Programmiersprache: [Java](https://java.sun.com) 17
 * Framework: [SpringBoot](https://spring.io/projects/spring-boot) Version 4
-* Datenbank: [PostgreSQL](https://www.postgresql.org/) (andere sind aber möglich und konfigurierbar)
+* Datenbank: [PostgreSQL](https://www.postgresql.org/) (standardmäßig konfiguriert, andere sind aber möglich und denkbar)
 * Build-Tool: [Maven](https://maven.apache.org/)
 * Containerisierung: [Docker](https://www.docker.com/)
 * Frontend: HTML5, CSS3, JavaScript libraries:
