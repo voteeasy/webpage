@@ -24,7 +24,7 @@ Bei Installation auf dem eigenen Rechner erreichst Du die Startseite über [http
 Als Administrator sollte man sich mit den folgenden Technologien auskennen, um VoteEasy installieren und betreiben zu können:
 
 * Programmiersprache: [Java](https://java.sun.com) 17
-* Framework: [SpringBoot](https://spring.io/projects/spring-boot) Version 3
+* Framework: [SpringBoot](https://spring.io/projects/spring-boot) Version 4
 * Datenbank: [PostgreSQL](https://www.postgresql.org/) (andere sind aber möglich und konfigurierbar)
 * Build-Tool: [Maven](https://maven.apache.org/)
 * Containerisierung: [Docker](https://www.docker.com/)
