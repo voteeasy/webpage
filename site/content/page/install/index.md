@@ -30,7 +30,7 @@ Als Administrator sollte man sich mit den folgenden Technologien auskennen, um V
 * Containerisierung: [Docker](https://www.docker.com/)
 * Frontend: HTML5, CSS3, JavaScript libraries:
      * [Charts JS](https://www.chartjs.org/)
-     * [Bootstrap 4.6.2](https://getbootstrap.com/docs/4.6/getting-started/introduction/)
+     * [Bootstrap 5.3.9](https://getbootstrap.com/docs/4.6/getting-started/introduction/) mit Popper 2
      * [Font Awesome Free 7.3.1](https://fontawesome.com/v7.3.1)
      * [Flag-Icons 7.6.0](https://www.npmjs.com/package/flag-icons)
      * [jQuery 3.7.1](https://jquery.com/)
