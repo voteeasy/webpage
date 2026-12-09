@@ -93,15 +93,20 @@ github = "voteeasy"
 #  bluesky = "username"
 
 [[menu.main]]
+name = "Pakete"
+url = "page/pakete/"
+weight = 1
+
+[[menu.main]]
 name = "Download"
 url = "page/download/"
-weight = 1
+weight = 2
 
 [[menu.main]]
 identifier = "demo"
 name = "Demo"
 url = "page/demo/"
-weight = 2
+weight = 3
 
 [[menu.main]]
 parent = "demo"
