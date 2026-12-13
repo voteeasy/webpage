@@ -44,7 +44,7 @@ In Vorjahren haben wir die Anwendung öffentlich mit [Heroku](https://www.heroku
 
 ### {{<icon class="fa fa-magnifying-glass-plus" style="font-size:32px;color:#ed9b57">}} Ausprobieren in 3 Schritten
 
-Unter der Annahme, dass Java, Maven und Docker bereits installiert sind, kann VoteEasy mit den folgenden Befehlen gestartet werden:
+Unter der Annahme, dass Java, Maven und Docker bereits installiert sind, kann die [VoteEasy](https://github.com/voteeasy/webapp)-Anwendung mit den folgenden Befehlen gestartet werden:
 
 ```bash
 $ git clone https://github.com/voteeasy/webapp.git
