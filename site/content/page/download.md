@@ -42,6 +42,8 @@ Seit 2026-11-01 ist die erste Version der VoteEasy-Webanwendung verfügbar, die 
 
 Die zugehörige Spring-Boot-Anwendung kann mit [Maven](https://maven.apache.org/) gebaut werden. Mittels [Docker](https://www.docker.com/) kann auch [PostgreSQL](https://www.postgresql.org/) als Datenbank verwendet werden.
 
+Mit jeder Veränderung wird eine [technische Webseite](https://voteeasy.github.io/webapp/) zur Verfügung gestellt, die einen detailreichen Blick auf Anwendungsinterna ermöglicht.
+
 ## Testsuite
 
 Zur Absicherung gegen etwaige Regressionen, haben wir eine Testsuite entwickelt, die die wichtigsten Anwendungsfälle abdeckt.
